@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "channels": [
+    {"name":"TVRI SPORT","category":"Olahraga","website_url":"https://klik.tvri.go.id/detailchannel/tvri_ch_03","stream_url":null},
+    {"name":"MOJI","category":"Olahraga | Hiburan","website_url":"https://www.vidio.com/micro/live/206-moji","stream_url":null},
+    {"name":"TVRI","category":"Nasional | Edukasi","website_url":"https://klik.tvri.go.id/detailchannel/TVRI_CH_00","stream_url":null},
+    {"name":"TRANS TV","category":"Nasional | Hiburan | Film","website_url":"https://www.transtv.co.id/live","stream_url":null},
+    {"name":"TRANS7","category":"Nasional | Hiburan","website_url":"https://www.transtv.co.id/live/streaming-tv/trans7","stream_url":null},
+    {"name":"RCTI","category":"Nasional | Hiburan | Olahraga","website_url":"https://www.transtv.co.id/live/streaming-tv/rcti","stream_url":null},
+    {"name":"SCTV","category":"Nasional | Hiburan | Musik","website_url":"https://www.transtv.co.id/live/streaming-tv/sctv","stream_url":null},
+    {"name":"Indosiar","category":"Nasional | Hiburan | Olahraga | Musik","website_url":"https://www.transtv.co.id/live/streaming-tv/indosiar","stream_url":null},
+    {"name":"GTV","category":"Nasional | Hiburan | Anak","website_url":"https://www.transtv.co.id/live/streaming-tv/gtv","stream_url":null},
+    {"name":"MNCTV","category":"Nasional | Hiburan | Anak | Musik","website_url":"https://www.transtv.co.id/live/streaming-tv/mnc","stream_url":null},
+    {"name":"ANTV","category":"Nasional | Hiburan","website_url":"https://www.transtv.co.id/live/streaming-tv/antv","stream_url":null},
+    {"name":"CNN Indonesia","category":"Berita","website_url":"https://www.transtv.co.id/live/cnn","stream_url":null},
+    {"name":"tvOne","category":"Berita | Olahraga","website_url":"https://www.tvonenews.com/live/","stream_url":null},
+    {"name":"CNBC Indonesia","category":"Berita","website_url":"https://www.cnbcindonesia.com/tv","stream_url":null},
+    {"name":"Metro TV","category":"Berita","website_url":"https://www.metrotvnews.com/live","stream_url":null},
+    {"name":"Kompas TV","category":"Berita","website_url":"https://www.transtv.co.id/live/streaming-tv/kompastv","stream_url":null},
+    {"name":"iNews","category":"Berita | Olahraga","website_url":"https://www.transtv.co.id/live/streaming-tv/inews","stream_url":null},
+    {"name":"RTV","category":"Anak | Hiburan","website_url":"https://www.transtv.co.id/live/streaming-tv/rtv","stream_url":null},
+    {"name":"Mentari TV","category":"Anak","website_url":"https://www.transtv.co.id/live/streaming-tv/mentaritv","stream_url":null},
+    {"name":"Rodja TV","category":"Religi","website_url":"https://rodja.tv/","stream_url":null},
+    {"name":"DAAI TV","category":"Edukasi | Hiburan","website_url":"https://www.transtv.co.id/live/streaming-tv/daaitv","stream_url":null},
+    {"name":"TVRI Jawa Barat","category":"Daerah | Nasional","website_url":"https://klik.tvri.go.id/detailchannel/TVRI_CH_09","stream_url":null},
+    {"name":"TVRI DKI","category":"Daerah | Nasional","website_url":"https://klik.tvri.go.id/detailchannel/TVRI_CH_01","stream_url":null}
+  ]
+}
