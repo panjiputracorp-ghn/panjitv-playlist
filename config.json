@@ -1,0 +1,34 @@
+{
+  "app_name": "PanjiTV",
+  "version": "1.2.0",
+  "config_version": 1,
+  "timezone": "Asia/Jakarta",
+  "maintenance_mode": false,
+  "maintenance_message": "PanjiTV sedang dalam pemeliharaan.",
+  "auto_refresh_minutes": 15,
+  "default_menu": "football",
+  "features": {
+    "live_tv": true,
+    "live_football": true,
+    "international_tv": true,
+    "match_schedule": true,
+    "movies": false,
+    "tv_series": false,
+    "favorites": true,
+    "search": true,
+    "notifications": false,
+    "ads": false
+  },
+  "playlist": {
+    "channels_url": "https://raw.githubusercontent.com/panjiputracorp-ghn/panjitv-playlist/main/channels.json",
+    "football_url": "https://raw.githubusercontent.com/panjiputracorp-ghn/panjitv-playlist/main/football.json"
+  },
+  "player": {
+    "engine": "Media3 ExoPlayer",
+    "auto_play": true,
+    "fullscreen": true,
+    "keep_screen_on": true,
+    "adaptive_quality": true,
+    "allow_external_browser": true
+  }
+}
