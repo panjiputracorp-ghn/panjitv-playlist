@@ -1,7 +1,7 @@
 {
   "version": 1,
   "channels": [
-    {"name":"TVRI SPORT HD","category":"Olahraga","website_url":"https://klik.tvri.go.id/detailchannel/tvri_ch_03","stream_url":null},
+    {"name":"TVRI SPORT","category":"Olahraga","website_url":"https://klik.tvri.go.id/detailchannel/tvri_ch_03","stream_url":null},
     {"name":"MOJI","category":"Olahraga | Hiburan","website_url":"https://www.vidio.com/micro/live/206-moji","stream_url":null},
     {"name":"TVRI","category":"Nasional | Edukasi","website_url":"https://klik.tvri.go.id/detailchannel/TVRI_CH_00","stream_url":null},
     {"name":"TRANS TV","category":"Nasional | Hiburan | Film","website_url":"https://www.transtv.co.id/live","stream_url":null},
