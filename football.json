@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "timezone": "Asia/Jakarta",
   "enabled": true,
   "auto_refresh_minutes": 15,
@@ -43,5 +43,15 @@
     "Arabic",
     "Spanish"
   ],
-  "matches": []
+  "matches": [
+    {
+      "id": "test-match-001",
+      "competition": "SIMULASI - TESTING",
+      "home": "Persib Bandung",
+      "away": "Persija Jakarta",
+      "kickoff": "2026-12-18T20:00:00+07:00",
+      "status": "upcoming",
+      "sources": []
+    }
+  ]
 }
