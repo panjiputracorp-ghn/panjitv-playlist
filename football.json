@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "timezone": "Asia/Jakarta",
   "enabled": true,
   "auto_refresh_minutes": 15,
@@ -46,17 +46,24 @@
   "matches": [
     {
       "id": "test-match-001",
-      "competition": "SIMULASI - PLAYER TESTING",
+      "competition": "SIMULASI - MULTI SERVER",
       "home": "Tim Demo A",
       "away": "Tim Demo B",
       "kickoff": "2026-12-18T20:00:00+07:00",
       "status": "upcoming",
       "sources": [
         {
-          "name": "Server 1 - Demo HLS",
+          "name": "Server 1 - Video HLS",
           "language": "Demo",
           "website_url": null,
           "stream_url": "https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8",
+          "authorized_in_app": true
+        },
+        {
+          "name": "Server 2 - Live HLS",
+          "language": "Demo",
+          "website_url": null,
+          "stream_url": "https://storage.googleapis.com/shaka-live-assets/player-source.m3u8",
           "authorized_in_app": true
         }
       ]
