@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "timezone": "Asia/Jakarta",
+  "enabled": true,
+  "auto_refresh_minutes": 15,
+  "priority_teams": [
+    "Persib Bandung",
+    "Persija Jakarta",
+    "Timnas Indonesia",
+    "Persebaya Surabaya",
+    "Arema FC",
+    "Real Madrid",
+    "Barcelona",
+    "Manchester United",
+    "Liverpool",
+    "Manchester City",
+    "Arsenal",
+    "Chelsea"
+  ],
+  "competitions": [
+    "BRI Super League",
+    "Pegadaian Championship",
+    "Timnas Indonesia",
+    "ASEAN Championship",
+    "AFC Champions League Elite",
+    "AFC Champions League Two",
+    "FIFA World Cup",
+    "Premier League",
+    "UEFA Champions League",
+    "UEFA Europa League",
+    "La Liga",
+    "Serie A",
+    "Bundesliga",
+    "Ligue 1",
+    "Saudi Pro League"
+  ],
+  "preferred_languages": [
+    "Indonesia",
+    "English",
+    "Thailand",
+    "Malaysia",
+    "Vietnam",
+    "Arabic",
+    "Spanish"
+  ],
+  "matches": []
+}
